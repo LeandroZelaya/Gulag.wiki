@@ -209,5 +209,7 @@ Diseñados con Tiled Map Editor, exportados en `.tmx`. En la versión mínima so
 ## 7. Aprobación
 
 **Firma:**
+
 **Aclaración:** Leandro Zelaya
+
 **Fecha:**
