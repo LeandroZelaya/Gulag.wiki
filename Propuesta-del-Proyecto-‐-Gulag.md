@@ -210,6 +210,6 @@ Diseñados con Tiled Map Editor, exportados en `.tmx`. En la versión mínima so
 
 **Firma:**
 
-**Aclaración:** Leandro Zelaya
+**Aclaración:** 
 
 **Fecha:**
