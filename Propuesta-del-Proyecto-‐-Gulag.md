@@ -205,3 +205,9 @@ Diseñados con Tiled Map Editor, exportados en `.tmx`. En la versión mínima so
 - **Ambientación en gulags soviéticos:** identidad visual propia y diferenciada dentro del género.
 - **Selección de mapa previa a la partida** (alcance deseable): agrega una capa de estrategia previa al combate.
 - **Arquitectura extensible y escalable:** diseño modular que permite incorporar personajes, mapas y modos adicionales sin reestructurar el sistema base.
+
+## 7. Aprobación
+
+**Firma:**
+**Aclaración:** Leandro Zelaya
+**Fecha:**
