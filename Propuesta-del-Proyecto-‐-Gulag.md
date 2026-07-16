@@ -12,7 +12,7 @@ El objetivo del trabajo es desarrollar un videojuego en red de acción y combate
 
 El propósito del proyecto es adquirir habilidades de investigación y aprendizaje autónomo, explorando el uso de LibGDX e incorporando conceptos de programación en red mediante sockets para lograr comunicación en tiempo real entre dos jugadores.
 
-<img width="1920" height="1080" alt="02-referencia-hotline-miami" src="https://github.com/user-attachments/assets/89dbbd53-6066-466b-bf04-6ec9f6b9777c" />
+<img width="1920" height="720" alt="02-referencia-hotline-miami" src="https://github.com/user-attachments/assets/89dbbd53-6066-466b-bf04-6ec9f6b9777c" />
 *Referencia externa extraída del videojuego Hotline Miami. Utilizada como inspiración visual y de cámara para la perspectiva cenital del proyecto.*
 ## 1.2 Alcance
 
