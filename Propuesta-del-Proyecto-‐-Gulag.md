@@ -14,6 +14,10 @@ El propósito del proyecto es adquirir habilidades de investigación y aprendiza
 
 <img width="1920" height="720" alt="02-referencia-hotline-miami" src="https://github.com/user-attachments/assets/89dbbd53-6066-466b-bf04-6ec9f6b9777c" />
 *Referencia externa extraída del videojuego Hotline Miami. Utilizada como inspiración visual y de cámara para la perspectiva cenital del proyecto.*
+
+[Resumen del juego Hotline Miami](https://www.youtube.com/watch?v=sOkbTx8tBfs)
+
+
 ## 1.2 Alcance
 
 ### 1.2.1 Alcance mínimo
@@ -22,9 +26,7 @@ El alcance mínimo del proyecto comprende:
 
 - **Menú principal:** opciones para iniciar partida como servidor o conectarse como cliente, y salir del juego.
 - **Arena de combate:** un único escenario cerrado ambientado en un gulag soviético.
-- **Sistema de movimiento y apuntado:
-<img width="1920" height="1080" alt="02-referencia-hotline-miami" src="https://github.com/user-attachments/assets/e482e278-4ed2-45a6-b960-75f8f63b8839" />
-** desplazamiento con teclado y apuntado libre con mouse.
+- **Sistema de movimiento y apuntado:** desplazamiento con teclado y apuntado libre con mouse.
 - **Sistema de combate básico:** ambos jugadores comienzan desarmados con ataque básico de puños; las armas aparecen con el tiempo.
 - **Sistema de vida:** barra de vida visible que disminuye con impactos; a cero, el jugador es eliminado.
 - **Detección de colisiones:** entre personajes, ataques, proyectiles y límites del escenario.
@@ -99,6 +101,10 @@ El proyecto será desarrollado de forma individual. Se utilizará Git y GitHub p
 
 *Gulag* es un videojuego de acción y combate 2D con vista cenital (top-down) para dos jugadores conectados en red. Es puramente arcade: sin historia, cinemáticas ni diálogos. La experiencia se centra exclusivamente en el combate directo entre dos jugadores. La ambientación está inspirada en los campos de trabajo forzado soviéticos (gulags): instalaciones carcelarias en ruinas, edificios abandonados de la era soviética y complejos industriales deteriorados. La estética cruda y oscura, junto con un ritmo de combate veloz, toma como referencia principal el estilo visual y de gameplay de *Hotline Miami*, adaptado a un formato competitivo 1 vs 1 entre jugadores humanos en red.
 
+<img width="1920" height="720" alt="03-boceto-pantalla-inicio" src="https://github.com/user-attachments/assets/d7ddb464-11ed-43e4-9d38-6e69e9414f26" />
+
+*Boceto generado con IA. Placeholder visual, no es un recurso final. Representa la ambientación buscada para la pantalla de inicio.*
+
 ### Mecánicas de juego
 
 **Movimiento y apuntado:** el personaje se mueve con teclado (W, A, S, D) y apunta libremente con el mouse; la orientación del sprite sigue la dirección del cursor.
@@ -135,11 +141,19 @@ Diseñados con Tiled Map Editor, exportados en `.tmx`. En la versión mínima so
 - **Mapa 2 — La Casa Abandonada (alcance deseable):** vivienda soviética en ruinas; habitaciones asimétricas conectadas por pasillos.
 - **Mapa 3 — El Complejo Industrial (alcance deseable):** fábrica/instalación industrial soviética; espacios amplios que favorecen el arma de fuego.
 
+<img width="1920" height="720" alt="04-boceto-mapa-la-celda" src="https://github.com/user-attachments/assets/53431341-2323-44cc-aea8-82454eff9ebd" />
+
+*Boceto generado con IA. Placeholder visual, no es un recurso final. Representa el diseño conceptual del único mapa disponible en el alcance mínimo (La Celda).*
+
 ### Personajes y elementos del juego
 
 **Personajes (alcance mínimo):** ambos jugadores controlan personajes idénticos, diferenciados solo por color de indumentaria. Estados visuales: Idle, Walk, Punch, Melee Attack, Shoot, Hit, Death. Animaciones simples/provisorias en esta etapa.
 
 **Personajes (alcance deseable):** múltiples personajes seleccionables con vida base, velocidad, daño y habilidad especial propios; selección previa a la partida.
+
+<img width="1920" height="720" alt="05-boceto-sprite-personajes" src="https://github.com/user-attachments/assets/9c5e5844-6dac-446c-b3d5-63c26d1ed976" />
+
+*Referencia generada con IA. Placeholder visual, no es un recurso final. Representa el estilo de sprite buscado para los personajes.*
 
 **Armas:** elemento central de la dinámica; ninguna equipada al inicio de ronda; categorías de fuego y cuerpo a cuerpo, con retorno automático a puños al agotarse.
 
@@ -153,6 +167,14 @@ Diseñados con Tiled Map Editor, exportados en `.tmx`. En la versión mínima so
 - Marcador de rondas (parte superior central).
 - Icono del arma equipada por cada jugador.
 - Indicador de munición restante (arma de fuego).
+
+<img width="1920" height="720" alt="06-boceto-hud" src="https://github.com/user-attachments/assets/fb724e37-7c16-4171-aa96-d72c3b4c5f77" />
+
+*Boceto generado con IA. Placeholder visual, no es un recurso final. Representa el diseño conceptual de la interfaz en pantalla.*
+
+<img width="1920" height="720" alt="07-boceto-pantalla-final" src="https://github.com/user-attachments/assets/3acba20d-ede0-4225-b26c-be7e06e5b2fe" />
+
+*Boceto generado con IA. Placeholder visual, no es un recurso final. Representa el diseño conceptual de la pantalla al finalizar la partida.*
 
 ## 5. Multijugador
 
