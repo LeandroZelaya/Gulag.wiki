@@ -12,6 +12,8 @@ El objetivo del trabajo es desarrollar un videojuego en red de acción y combate
 
 El propósito del proyecto es adquirir habilidades de investigación y aprendizaje autónomo, explorando el uso de LibGDX e incorporando conceptos de programación en red mediante sockets para lograr comunicación en tiempo real entre dos jugadores.
 
+<img width="1920" height="1080" alt="02-referencia-hotline-miami" src="https://github.com/user-attachments/assets/89dbbd53-6066-466b-bf04-6ec9f6b9777c" />
+*Referencia externa extraída del videojuego Hotline Miami. Utilizada como inspiración visual y de cámara para la perspectiva cenital del proyecto.*
 ## 1.2 Alcance
 
 ### 1.2.1 Alcance mínimo
@@ -20,7 +22,9 @@ El alcance mínimo del proyecto comprende:
 
 - **Menú principal:** opciones para iniciar partida como servidor o conectarse como cliente, y salir del juego.
 - **Arena de combate:** un único escenario cerrado ambientado en un gulag soviético.
-- **Sistema de movimiento y apuntado:** desplazamiento con teclado y apuntado libre con mouse.
+- **Sistema de movimiento y apuntado:
+<img width="1920" height="1080" alt="02-referencia-hotline-miami" src="https://github.com/user-attachments/assets/e482e278-4ed2-45a6-b960-75f8f63b8839" />
+** desplazamiento con teclado y apuntado libre con mouse.
 - **Sistema de combate básico:** ambos jugadores comienzan desarmados con ataque básico de puños; las armas aparecen con el tiempo.
 - **Sistema de vida:** barra de vida visible que disminuye con impactos; a cero, el jugador es eliminado.
 - **Detección de colisiones:** entre personajes, ataques, proyectiles y límites del escenario.
